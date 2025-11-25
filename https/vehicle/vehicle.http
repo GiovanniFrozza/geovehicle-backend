@@ -1,0 +1,15 @@
+### GET VEHICLE
+GET {{host}}/api/vehicle
+
+### POST VEHICLE
+POST {{host}}/api/vehicle
+Content-Type: application/json
+
+{
+    "name": "Giovanni"
+}
+
+
+
+
+
